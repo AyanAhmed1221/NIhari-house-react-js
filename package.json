@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@afzalimdad9/overlay-navbar": "^1.1.0",
+    "react-icons": "^5.5.0",
+    "react-slick": "^0.31.0",
+    "slick-carousel": "^1.8.1"
+  }
+}
